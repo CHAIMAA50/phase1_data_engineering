@@ -17,6 +17,14 @@ paysim.csv
 ```bash
 pip install -r requirements.txt
 ```
+## Installation
+```bash
+ python -m pip install pandas 
+```
+## Installation
+```bash
+python -m pip install networkx 
+```
 
 ## Utilisation
 ```bash
